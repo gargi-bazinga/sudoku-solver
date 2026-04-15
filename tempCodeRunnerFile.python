@@ -1,0 +1,5 @@
+#string formatting
+name = input("Enter your name: ")
+age = input("Enter your age: ")
+f_string = "My name is {} and I am {} years old.".format(name, age)
+print(f_string)
